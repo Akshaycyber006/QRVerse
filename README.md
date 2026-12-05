@@ -4,6 +4,20 @@
 
 A cross-platform smart QR platform built with Expo SDK 57 and React Native.
 
+## Screenshots
+
+<p align="center">
+  <img src="assets/screenshots/1-home.png" width="250" alt="QRVerse Home" />
+  <img src="assets/screenshots/2-create.png" width="250" alt="QRVerse Create QR" />
+  <img src="assets/screenshots/3-qr-detail.png" width="250" alt="QRVerse QR Detail" />
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/4-link-vault.png" width="250" alt="QRVerse Link Vault" />
+  <img src="assets/screenshots/5-transfer.png" width="250" alt="QRVerse Transfer" />
+  <img src="assets/screenshots/6-settings.png" width="250" alt="QRVerse Settings" />
+</p>
+
 ## Features
 
 - Smart QR Code Generator
